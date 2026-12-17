@@ -3,7 +3,9 @@
 Командная оценка задач (planning poker) в реальном времени. Полностью статическое
 приложение: работает прямо в браузере, без регистрации и без своего сервера.
 
-**Живая версия:** https://chubakur.github.io/planning-poker/
+**Живая версия (статика):** https://chubakur.github.io/planning-poker/
+
+**Версия на Arcod (свой backend + websocket):** [`arcod/`](arcod/) — запуск через `cd arcod && ./run.sh`, UI на `http://localhost:8080`.
 
 ## Возможности
 
